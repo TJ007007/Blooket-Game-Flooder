@@ -1,7 +1,6 @@
 <div align="center">
     <h1>Blooket Game Flooder</h1>
     <h3>the Working blooket botter</h3>
-</div>
 
 <br>
 
