@@ -1,0 +1,9 @@
+# modules
+node_modules
+bun.lock
+
+# data
+.env
+
+# mac cnf
+.DS_Store
